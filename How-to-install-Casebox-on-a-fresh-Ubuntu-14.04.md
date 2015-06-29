@@ -10,10 +10,10 @@ Start with a clean install and make sure the software is up to date:
 `$ sudo apt-get update`
 
 ## Install Apache 2.4
-`$ sudo apt-get install apache2`
-`$ sudo a2enmod rewrite`
-`$ sudo a2enmod headers`
-`$ sudo a2enmod ssl`
+`$ sudo apt-get install apache2
+$ sudo a2enmod rewrite
+$ sudo a2enmod headers
+$ sudo a2enmod ssl`
 
 ------------------------------------------------
 For *developer* mode on local server
