@@ -43,7 +43,7 @@ For security reasons, run:
 `$ tar xzf solr-5.2.0.tgz solr-5.2.0/bin/install_solr_service.sh --strip-components=2`  
 `$ sudo bash ./install_solr_service.sh solr-5.2.0.tgz`  
 
-Follow on-screen instructions and then confirm by running
+Follow on-screen instructions and then confirm by running  
 `$ sudo service solr status`  
 
 ## Install Imagemagick and imagick for php
