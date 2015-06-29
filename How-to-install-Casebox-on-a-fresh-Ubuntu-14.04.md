@@ -63,7 +63,7 @@ Follow on-screen instructions and then confirm by running
 `$ sudo chown -R www-data:www-data /var/www/html/casebox/`  
 
 ------------------------------------------------
-For *developer* mode on local server
+For *developer* mode on local server  
 `$ cd casebox`  
 `$ sudo git checkout devel`  
 `$ sudo chown -R www-data:www-data /var/www/html/casebox/`  
