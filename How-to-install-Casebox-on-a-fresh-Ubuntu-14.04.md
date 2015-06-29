@@ -1,13 +1,7 @@
-Thanks for all the great work!
-
-We have been working on clean installations on Ubuntu system and we have come with a set of instructions similar to those you provide on the CentOS script.
-
-Here are the instructions if they are of any help:
-
 # Casebox on Ubuntu 14.04
 
 Start with a clean install and make sure the software is up to date:
-`$ sudo apt-get update`
+`$ sudo apt-get update`  
 
 ## Install Apache 2.4
 `$ sudo apt-get install apache2`  
@@ -16,26 +10,26 @@ Start with a clean install and make sure the software is up to date:
 `$ sudo a2enmod ssl`  
 
 ------------------------------------------------
-For *developer* mode on local server
-`$ echo "ServerName localhost" | sudo tee /etc/apache2/conf-available/fqdn.conf`
-`$ sudo a2enconf fqdn`
+For *developer* mode on local server  
+`$ echo "ServerName localhost" | sudo tee /etc/apache2/conf-available/fqdn.conf`  
+`$ sudo a2enconf fqdn`  
 
 ------------------------------------------------
-`sudo service apache2 restart`
+`sudo service apache2 restart`  
 
 ## Install MySQL 5.x
 * When configuring root password, the casebox install script had issues with special characters.  Avoid quotes and other characters to prevent conflicts:
 
 `$ sudo apt-get install mysql-server php5-mysql`  
 `$ sudo mysql_install_db`  
-For security reasons, run:
-`$ sudo mysql_secure_installation`
+For security reasons, run:  
+`$ sudo mysql_secure_installation`  
 
 ## Insatll PHP 5.x
-`$ sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-mysqlnd`
+`$ sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-mysqlnd`  
 
 ## Install JAVA (1.7+)
-`$ sudo apt-get install default-jdk`
+`$ sudo apt-get install default-jdk`  
 
 ## Install SOLR 5.2
 - Navigate to: http://lucene.apache.org/solr/
@@ -44,38 +38,38 @@ For security reasons, run:
 - Download: **solr-5.X.X.tgz** (as of this writting solr-5.2.0.tgz)
 - On the terminal cd to the donwload location
 
-`$ tar xzf solr-5.2.0.tgz solr-5.2.0/bin/install_solr_service.sh --strip-components=2`
-`$ sudo bash ./install_solr_service.sh solr-5.2.0.tgz`
+`$ tar xzf solr-5.2.0.tgz solr-5.2.0/bin/install_solr_service.sh --strip-components=2`  
+`$ sudo bash ./install_solr_service.sh solr-5.2.0.tgz`  
 
 Follow on-screen instructions and then confirm by running
-`$ sudo service solr status`
+`$ sudo service solr status`  
 
 ## Install Imagemagick and imagick for php
-`$ sudo apt-get install imagemagick`
-`$ sudo apt-get install php5-imagick`
-`$ sudo php5enmod imagick`
-`$ sudo service apache2 restart`
+`$ sudo apt-get install imagemagick`  
+`$ sudo apt-get install php5-imagick`  
+`$ sudo php5enmod imagick`  
+`$ sudo service apache2 restart`  
 
 ## Clone and install the project
 - cd to **/var/www/html** (default Apache 2.4 directory under Ubuntu)
 
-`$ sudo apt-get install git`
-`$ sudo git clone https://github.com/KETSE/casebox.git`
-`$ sudo mkdir /var/www/html/casebox/logs`
-`$ sudo mkdir /var/www/html/casebox/data`
-`$ sudo touch /var/www/html/casebox/httpsdocs/config.ini`
-`$ sudo chown -R www-data:www-data /var/www/html/casebox/`
+`$ sudo apt-get install git`  
+`$ sudo git clone https://github.com/KETSE/casebox.git`  
+`$ sudo mkdir /var/www/html/casebox/logs`  
+`$ sudo mkdir /var/www/html/casebox/data`  
+`$ sudo touch /var/www/html/casebox/httpsdocs/config.ini`  
+`$ sudo chown -R www-data:www-data /var/www/html/casebox/`  
 
 ------------------------------------------------
 For *developer* mode on local server
-`$ cd casebox`
-`$ sudo git checkout devel`
-`$ sudo chown -R www-data:www-data /var/www/html/casebox/`
+`$ cd casebox`  
+`$ sudo git checkout devel`  
+`$ sudo chown -R www-data:www-data /var/www/html/casebox/`  
 
 ------------------------------------------------
 
 ## Run the Casebox install.php
-`$ sudo php bin/install.php`
+`$ sudo php bin/install.php`  
 
 __Important !__
 - Default Apache owner on Ubuntu is **www-data**, not *apache*, be sure to override that default.
@@ -165,4 +159,4 @@ __Important !__
 </VirtualHost>
 ```
 
-`$ sudo service apache2 restart`
+`$ sudo service apache2 restart`  
