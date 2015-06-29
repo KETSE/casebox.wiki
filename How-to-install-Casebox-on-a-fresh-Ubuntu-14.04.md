@@ -1,3 +1,5 @@
+Thanks to @RafaPolit for this guide.
+
 # Casebox on Ubuntu 14.04
 
 Start with a clean install and make sure the software is up to date:
