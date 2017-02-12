@@ -1,5 +1,3 @@
-# Apache2 configurations
-
 Install software:
     
     apt-get install apache2 libapache2-mod-fastcgi php-mysql php7.1-mysql

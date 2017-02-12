@@ -1,7 +1,3 @@
-# Ubuntu 14.04x64
-
-Nginx, PHP7, MySQL configurations.
-
 Login to ubuntu server console.
 
 Update:

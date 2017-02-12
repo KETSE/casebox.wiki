@@ -1,7 +1,3 @@
-# CentOS 7.2 x64
-
-Nginx, PHP7, MySQL configurations.
-
 Login to CentOS server console.
 
 Update: 
