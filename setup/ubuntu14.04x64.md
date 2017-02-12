@@ -1,8 +1,8 @@
 # Ubuntu 14.04x64
 
-Login to ubuntu server console.
+Nginx, PHP7, MySQL configurations.
 
-![apt update](../img/image00.png)
+Login to ubuntu server console.
 
 Update:
 
@@ -39,8 +39,6 @@ Install JAVA 8:
     apt-get update
     
     apt-get install -y oracle-java8-installer ca-certificates oracle-java8-set-default
-
-![JAVA8 install](../img/image06.png)
 
 Install LibreOffice:
 
@@ -159,8 +157,6 @@ Install composer:
 Install MySQL:
 
     apt-get install mysql-common mysql-client mysql-server
-    
-![MySQL install](../img/image05.png)    
     
 Create CaseBox database:
     
@@ -298,8 +294,6 @@ Output:
     redis_port (6379):
     ...
 
-![Casebox setup log](../img/image04.png)
-
 Create CaseBox Apache Solr indexes:
 
     cd /var/www/casebox
@@ -324,6 +318,7 @@ Restart services:
     
     service solr restart
 
-Access CaseBox page:
+Casebox default username and password:
 
-![Casebox setup log](../img/image01.png)
+    Username: root
+    Password: a
